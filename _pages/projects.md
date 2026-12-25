@@ -3,6 +3,8 @@ title: "Projects"
 permalink: /projects/
 ---
 
+🗣️ **[Οδός Γειτόνων](https://geitones.fragkakis.org)** — A browser-based 3D game: trade insults with your neighbours from an Athens balcony (in Greek).
+
 🎉 **[PRty time](https://github.com/fragkakis/prty-time)** — Overview of your Github PRs on your Mac.
 
 ⚓ **[Kapetan Odysseas](https://kapetan-odysseas.fragkakis.org)** — A browser-based game: dock a ferry in real Greek ports.
