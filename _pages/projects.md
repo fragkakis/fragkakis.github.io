@@ -3,6 +3,8 @@ title: "Projects"
 permalink: /projects/
 ---
 
+⛪ **[Nea Moni of Chios](https://nea-moni.fragkakis.org)** — Walk through the 11th-century Byzantine monastery in 3D, in your browser.
+
 🗣️ **[Οδός Γειτόνων](https://geitones.fragkakis.org)** — A browser-based 3D game: trade insults with your neighbours from an Athens balcony (in Greek).
 
 🎉 **[PRty time](https://github.com/fragkakis/prty-time)** — Overview of your Github PRs on your Mac.
